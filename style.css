@@ -1,0 +1,52 @@
+.main {
+  background-color: rgb(37, 37, 37);
+  height: 700px;
+  width: 50%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  border-radius: 20px;
+  border: 1px solid red;
+}
+.heading{
+text-align: center;
+    font-weight: 600;
+    color: orangered;
+}
+p {
+  width: 90%;
+  text-align: center;
+  font-size: 20px;
+  color: orangered;
+  font-family: Arial, Helvetica, sans-serif;
+}
+input {
+  padding-left: 10%;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: rgb(43, 54, 54);
+  font-size: 1rem;
+  color: white;
+  border: 1px solid orangered;
+  border-radius: 30px;
+  width: 80%;
+}
+button {
+  padding: 10px 10px;
+  background-color: rgb(255, 66, 41);
+  font-size: 1rem;
+  color: white;
+  border-width: 0px;
+  border-radius: 30px;
+  width: 70%;
+  cursor: pointer;
+
+  transition: ease-in-out 0.2s all;
+}
+button:hover {
+  background-color: gray;
+  border-width: 0px;
+}
